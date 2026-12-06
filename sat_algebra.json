@@ -1,0 +1,31 @@
+{
+    "subject": "SAT Math",
+    "lesson": "Algebra",
+  
+    "study_guide": [
+      "Variables represent unknown values",
+      "Linear equations can be solved by isolating the variable",
+      "Slope represents rate of change",
+      "Slope-intercept form is y = mx + b",
+      "Systems of equations have one solution, no solution, or infinitely many solutions",
+      "Algebra is used to model real-world relationships"
+    ],
+  
+    "questions": [
+        {
+            "question": "What does slope represent?",
+            "keywords": ["rate", "change", "slope"],
+            "follow_up": "You mentioned slope. How would you explain it to someone who has never seen a graph before?"
+        },
+
+        {
+            "question": "How do you solve a linear equation?",
+            "keywords": ["variable", "isolate", "operation"],
+            "follow_up": "Why do we have to isolate the variable?"
+        }
+    ]
+  }
+
+
+
+

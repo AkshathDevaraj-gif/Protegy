@@ -1,0 +1,16 @@
+{
+  "subject": "Physics",
+  "lesson": "Magnetism",
+
+  "study_guide": [
+    "Magnets have north and south poles",
+    "Opposite poles attract",
+    "Like poles repel",
+    "Magnetic fields surround magnets"
+  ],
+
+  {
+    "question": "What is a magnetic field?",
+    "keywords": ["field", "magnet", "force"],
+    "follow_up": "You mentioned magnets, but what role does force play?"
+  }

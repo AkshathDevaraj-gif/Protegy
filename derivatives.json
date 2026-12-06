@@ -1,0 +1,28 @@
+{
+  "subject": "Calculus",
+  "lesson": "Derivatives",
+
+  "study_guide": [
+    "Derivative measures rate of change",
+    "Derivative gives slope of a tangent line",
+    "Power Rule is commonly used",
+    "Derivatives help find maxima and minima"
+  ],
+
+  "questions": [
+    {
+      "question": "What does a derivative measure?",
+      "keywords": ["rate", "change"]
+    },
+
+    {
+      "question": "What does a derivative represent graphically?",
+      "keywords": ["slope"]
+    },
+
+    {
+      "question": "What is the Power Rule used for?",
+      "keywords": ["derivative", "power"]
+    }
+  ]
+}

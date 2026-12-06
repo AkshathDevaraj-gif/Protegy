@@ -1,0 +1,4 @@
+TeachAI
+
+Initial terminal prototype
+

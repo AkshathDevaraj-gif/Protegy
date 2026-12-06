@@ -1,0 +1,23 @@
+{
+    "subject": "Physics",
+    "lesson": "Forces",
+  
+    "study_guide": [
+      "Force is a push or pull",
+      "Measured in Newtons",
+      "F = ma",
+      "Force causes acceleration"
+    ],
+  
+    "questions": [
+      {
+        "question": "What is a force?",
+        "keywords": ["push", "pull", "force"]
+      },
+  
+      {
+        "question": "What equation relates force, mass, and acceleration?",
+        "keywords": ["f", "m", "a"]
+      }
+    ]
+  }
