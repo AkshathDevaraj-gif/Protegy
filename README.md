@@ -1,4 +1,4 @@
-TeachAI
+Protegy
 
 Initial terminal prototype
 
